@@ -1,0 +1,11 @@
+feedback_id,order_date,item,rating,wait_minutes,comment
+F001,2026-12-01,Idli,5,5,Good taste
+F002,2026-12-01,Dosa,4,8,Good quality
+F003,2026-12-01,Veg Meals,3,12,Average food
+F004,2026-12-01,Samosa,4,6,Crispy
+F005,2026-12-01,Tea,5,3,Excellent
+F006,2026-12-02,Idli,4,5,Fresh food
+F007,2026-12-02,Veg Meals,2,15,Long waiting time
+F008,2026-12-02,Coffee,5,4,Good coffee
+F009,2026-12-02,Puff,3,7,Average taste
+F010,2026-12-03,Dosa,5,6,Very good
